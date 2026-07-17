@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Les Terrasses Du Beldi — base layer. Light, warm, sun-baked. Locked light
+   theme (a genuinely light warm hospitality brand — BRAND.md override of the
+   taste-skill dark default; justified in BUILD-NOTES). */
+
+:root {
+  color-scheme: light;
+  --shell-pad: clamp(1.25rem, 5vw, 3.5rem);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Display type: tighten the DM Serif rhythm for big headings */
+.font-display {
+  letter-spacing: -0.01em;
+}
+
+.h-display {
+  line-height: 0.98;
+}
+
+/* Container shell */
+.shell {
+  width: 100%;
+  max-width: theme("maxWidth.shell");
+  margin-inline: auto;
+  padding-inline: var(--shell-pad);
+}
+
+/* Eyebrow / kicker */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: theme("letterSpacing.eyebrow");
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+/* A hand-thin rule that echoes the menu-board underlines */
+.rule-gold {
+  height: 2px;
+  width: 3rem;
+  background: linear-gradient(90deg, theme("colors.saffron"), theme("colors.terracotta"));
+  border-radius: 2px;
+}
+
+/* Zellij fret: a subtle repeating tile motif used sparingly as a divider */
+.zellij-band {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(78, 122, 92, 0.16) 0,
+    rgba(78, 122, 92, 0.16) 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+/* Hero ken-burns drift (GSAP takes over when JS is on; this is the CSS fallback).
+   Guarded so reduced-motion users get a still image. */
+@media (prefers-reduced-motion: no-preference) {
+  .kenburns {
+    animation: drift 22s ease-in-out infinite alternate;
+  }
+}
+
+/* Focus visibility — warm terracotta ring on the plaster ground */
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid theme("colors.terracotta");
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* Reveal: elements marked to animate start hidden ONLY when JS confirms it can
+   restore them. Default (no-JS) = fully visible. The Reveal component sets the
+   inline start state itself, so nothing here traps content. */

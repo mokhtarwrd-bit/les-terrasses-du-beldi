@@ -1,0 +1,209 @@
+{
+  "_meta": {
+    "client": "Les Terrasses Du Beldi",
+    "languages": ["fr", "en"],
+    "defaultLang": "fr",
+    "voice": "Warm, appetising, characterful Marrakech host — proud of the rooftop and the Koutoubia sunset, never corporate.",
+    "honesty": "Only verified facts. 4.4/338 = Google. Full weekly hours unknown (placeholder). Menu + prices from the venue's own boards. WhatsApp uses the listed mobile — CONFIRM it is monitored before publish."
+  },
+  "contact": {
+    "phoneDisplay": "06 61 14 21 20",
+    "phoneIntl": "+212661142120",
+    "tel": "tel:+212661142120",
+    "whatsapp": "https://wa.me/212661142120",
+    "address": "202 Rue Bab Doukkala, Marrakech 40000",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=31.631716,-7.9950795",
+    "listing": "https://maps.google.com/?cid=12337955759797780339",
+    "geo": { "lat": 31.631716, "lng": -7.9950795 },
+    "hoursNote": { "fr": "Ouvert tous les jours · ferme à 23h", "en": "Open daily · closes 11 PM" },
+    "hoursPlaceholder": true
+  },
+  "nav": {
+    "home": { "fr": "Accueil", "en": "Home" },
+    "about": { "fr": "Le lieu", "en": "The Rooftop" },
+    "menu": { "fr": "Carte", "en": "Menu" },
+    "contact": { "fr": "Nous trouver", "en": "Find Us" },
+    "reserve": { "fr": "Réserver", "en": "Reserve" }
+  },
+  "cta": {
+    "reserve": { "fr": "Réserver une table", "en": "Reserve a table" },
+    "call": { "fr": "Appeler pour réserver", "en": "Call to reserve" },
+    "whatsapp": { "fr": "Écrire sur WhatsApp", "en": "Message on WhatsApp" },
+    "directions": { "fr": "Itinéraire", "en": "Get directions" },
+    "viewMenu": { "fr": "Voir la carte", "en": "View the menu" },
+    "callShort": { "fr": "Appeler", "en": "Call" }
+  },
+  "hero": {
+    "eyebrow": { "fr": "Restaurant rooftop · Médina de Marrakech", "en": "Rooftop restaurant · Marrakech medina" },
+    "headline": { "fr": "La médina à vos pieds, la Koutoubia au coucher du soleil", "en": "The medina at your feet, the Koutoubia at sunset" },
+    "subhead": { "fr": "Cuisine marocaine authentique servie en terrasse, sur les toits de Bab Doukkala. Tagines, couscous et thé à la menthe, face au minaret.", "en": "Authentic Moroccan cooking served on the rooftop above Bab Doukkala. Tagines, couscous and mint tea, facing the minaret." },
+    "ratingLine": { "fr": "4,4 ★ · 338 avis Google", "en": "4.4 ★ · 338 Google reviews" }
+  },
+  "intro": {
+    "eyebrow": { "fr": "Bienvenue", "en": "Welcome" },
+    "title": { "fr": "Un toit ouvert sur Marrakech", "en": "A rooftop open to Marrakech" },
+    "body": { "fr": "À deux pas de Bab Doukkala, Les Terrasses Du Beldi vous accueillent sur les toits de la médina. On y monte pour la vue : les terrasses ocre, le minaret de la Koutoubia, le ciel qui vire à l'orange. Et on y reste pour la cuisine, des plats beldi préparés comme à la maison. Midi ensoleillé ou dîner à la tombée de la nuit, la table se prolonge.", "en": "A few steps from Bab Doukkala, Les Terrasses Du Beldi welcomes you onto the rooftops of the medina. You climb up for the view: ochre terraces, the Koutoubia minaret, a sky turning amber. And you stay for the food, beldi dishes cooked the way they are at home. Sunlit lunch or dinner as night falls, the table lingers." }
+  },
+  "experience": {
+    "eyebrow": { "fr": "L'expérience", "en": "The experience" },
+    "title": { "fr": "Du déjeuner au coucher du soleil", "en": "From lunch to golden hour" },
+    "items": [
+      { "title": { "fr": "La terrasse", "en": "The rooftop" }, "body": { "fr": "Tables sous les parasols le jour, lanternes tressées le soir, et la médina à perte de vue.", "en": "Tables under parasols by day, woven lanterns by night, and the medina as far as you can see." } },
+      { "title": { "fr": "Face à la Koutoubia", "en": "Facing the Koutoubia" }, "body": { "fr": "Le minaret à l'horizon et le meilleur siège de la médina quand le soleil se couche.", "en": "The minaret on the horizon and the best seat in the medina when the sun goes down." } },
+      { "title": { "fr": "Cuisine beldi", "en": "Beldi kitchen" }, "body": { "fr": "Tagines, couscous du vendredi, brochettes au charbon, pastilla et pâtisseries maison.", "en": "Tagines, Friday couscous, charcoal brochettes, pastilla and homemade pastries." } }
+    ]
+  },
+  "signatures": {
+    "eyebrow": { "fr": "Nos incontournables", "en": "House favourites" },
+    "title": { "fr": "Ce que l'on commande ici", "en": "What people order here" },
+    "items": [
+      { "name": { "fr": "Couscous & Tfaya", "en": "Couscous & Tfaya" }, "desc": { "fr": "Notre couscous, sa semoule légère et sa sauce à l'oignon confit.", "en": "Our couscous, light semolina and candied-onion tfaya sauce." } },
+      { "name": { "fr": "Tagine Kefta aux œufs", "en": "Kefta tagine with eggs" }, "desc": { "fr": "Boulettes de viande mijotées, œuf coulant, pain frais.", "en": "Simmered meatballs, a soft egg, fresh bread." } },
+      { "name": { "fr": "Brochettes au charbon", "en": "Charcoal brochettes" }, "desc": { "fr": "Bœuf, poulet mariné, kefta ou merguez, avec deux garnitures.", "en": "Beef, marinated chicken, kefta or merguez, with two sides." } },
+      { "name": { "fr": "Pastilla", "en": "Pastilla" }, "desc": { "fr": "Poulet ou fruits de mer, feuilletée et parfumée.", "en": "Chicken or seafood, flaky and fragrant." } }
+    ]
+  },
+  "menu": {
+    "eyebrow": { "fr": "La carte", "en": "The menu" },
+    "title": { "fr": "Carte beldi rooftop", "en": "Beldi rooftop menu" },
+    "note": { "fr": "Prix en dirhams (DH). Carte relevée sur place et susceptible d'évoluer ; confirmez les disponibilités du jour.", "en": "Prices in dirhams (DH). Menu taken from the venue's board and subject to change; confirm the day's availability." },
+    "sidesNote": { "fr": "Grillades servies avec 2 accompagnements au choix : riz, légumes sautés ou frites.", "en": "Grills served with 2 sides of your choice: rice, sautéed vegetables or French fries." },
+    "categories": [
+      {
+        "name": { "fr": "Nos entrées", "en": "Starters" },
+        "items": [
+          { "fr": "Assortiment de salades marocaines", "en": "Assortment of Moroccan salads", "price": "45" },
+          { "fr": "Salade marocaine", "en": "Moroccan salad", "price": "30" },
+          { "fr": "Salade du chef", "en": "Chef's salad", "price": "60" },
+          { "fr": "Sélection de briwate (viande, légumes, poulet ou fromage)", "en": "Selection of briwate (meat, vegetables, chicken or cheese)", "price": "60" },
+          { "fr": "Pastilla fruits de mer", "en": "Seafood pastilla", "price": "85" },
+          { "fr": "Pastilla poulet", "en": "Chicken pastilla", "price": "75" }
+        ]
+      },
+      {
+        "name": { "fr": "Nos tagines", "en": "Tagines" },
+        "items": [
+          { "fr": "Tagine viande au pruneau, amande et sésame", "en": "Meat tagine with prunes, almonds and sesame", "price": "75" },
+          { "fr": "Tagine poulet au citron", "en": "Chicken tagine with lemon", "price": "65" },
+          { "fr": "Tagine végétarien", "en": "Vegetarian tagine", "price": "55" },
+          { "fr": "Tagine kefta aux œufs", "en": "Kefta tagine with eggs", "price": "60" },
+          { "fr": "Tangia marrakchia", "en": "Marrakesh tangia", "price": "80" }
+        ]
+      },
+      {
+        "name": { "fr": "Nos couscous", "en": "Couscous" },
+        "items": [
+          { "fr": "7 légumes et tfaya (sauce à l'oignon confit)", "en": "7 vegetables and tfaya (candied-onion sauce)", "price": "60" },
+          { "fr": "Bœuf et tfaya (sauce à l'oignon confit)", "en": "Beef and tfaya (candied-onion sauce)", "price": "80" },
+          { "fr": "Poulet et tfaya (sauce à l'oignon confit)", "en": "Chicken and tfaya (candied-onion sauce)", "price": "70" }
+        ]
+      },
+      {
+        "name": { "fr": "Nos grillades", "en": "Grills" },
+        "items": [
+          { "fr": "Brochettes bœuf", "en": "Beef kebab", "price": "75" },
+          { "fr": "Brochettes poulet mariné", "en": "Marinated chicken kebab", "price": "70" },
+          { "fr": "Brochettes kefta", "en": "Kefta kebab", "price": "70" },
+          { "fr": "Merguez", "en": "Merguez sausage", "price": "70" },
+          { "fr": "Côtelettes d'agneau", "en": "Lamb chops", "price": "75" },
+          { "fr": "Mixte gril", "en": "Mixed grill", "price": "85" }
+        ]
+      },
+      {
+        "name": { "fr": "Suppléments garniture", "en": "Extra sides" },
+        "items": [
+          { "fr": "Frites", "en": "French fries", "price": "15" },
+          { "fr": "Légumes sautés", "en": "Sautéed vegetables", "price": "20" },
+          { "fr": "Riz parfumé", "en": "Fragrant rice", "price": "20" }
+        ]
+      },
+      {
+        "name": { "fr": "Desserts", "en": "Desserts" },
+        "items": [
+          { "fr": "Orange à la cannelle et fleur d'oranger", "en": "Orange with cinnamon and orange blossom", "price": "25" },
+          { "fr": "Moelleux au chocolat", "en": "Chocolate fondant", "price": "45" },
+          { "fr": "Mousse au chocolat", "en": "Chocolate mousse", "price": "30" },
+          { "fr": "Salade de fruits", "en": "Fruit salad", "price": "30" },
+          { "fr": "Panna cotta au coulis de framboise", "en": "Panna cotta with raspberry coulis", "price": "30" },
+          { "fr": "Sélection de pâtisseries marocaines", "en": "Selection of Moroccan pastries", "price": "35" }
+        ]
+      },
+      {
+        "name": { "fr": "Jus & smoothies", "en": "Juices & smoothies" },
+        "items": [
+          { "fr": "Jus de citron à la menthe fraîche", "en": "Lemon juice with fresh mint", "price": "20" },
+          { "fr": "Jus d'orange", "en": "Orange juice", "price": "18" },
+          { "fr": "Jus de carotte", "en": "Carrot juice", "price": "20" },
+          { "fr": "Jus de pomme", "en": "Apple juice", "price": "20" },
+          { "fr": "Jus de banane", "en": "Banana juice", "price": "20" },
+          { "fr": "Jus d'avocat", "en": "Avocado juice", "price": "25" },
+          { "fr": "Jus de fraise", "en": "Strawberry juice", "price": "25" },
+          { "fr": "Jus panaché", "en": "Mixed juice", "price": "30" }
+        ]
+      },
+      {
+        "name": { "fr": "Boissons chaudes", "en": "Hot drinks" },
+        "items": [
+          { "fr": "Thé à la menthe", "en": "Mint tea", "price": "16" },
+          { "fr": "Café espresso", "en": "Espresso", "price": "16" },
+          { "fr": "Café nespresso", "en": "Nespresso coffee", "price": "20" },
+          { "fr": "Café américain", "en": "American coffee", "price": "20" },
+          { "fr": "Café noss noss", "en": "Noss noss coffee", "price": "18" },
+          { "fr": "Café ou thé gourmand (avec pâtisseries marocaines)", "en": "Gourmet coffee or tea (with Moroccan pastries)", "price": "45" },
+          { "fr": "Thés du monde, infusions & thés glacés (by Tchaba)", "en": "World teas, infusions & iced teas (by Tchaba)", "price": "32" }
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": { "fr": "En images", "en": "In pictures" },
+    "title": { "fr": "Un aperçu de la terrasse", "en": "A look at the rooftop" }
+  },
+  "about": {
+    "eyebrow": { "fr": "Le lieu", "en": "The place" },
+    "title": { "fr": "Les Terrasses Du Beldi", "en": "Les Terrasses Du Beldi" },
+    "lead": { "fr": "Un rooftop au cœur de la médina, entre zellige vert, lanternes tressées et fresques colorées.", "en": "A rooftop in the heart of the medina: green zellige, woven lanterns and colourful murals." },
+    "body1": { "fr": "Poussez la porte, montez l'escalier de la médina et débouchez sur la lumière : la terrasse s'ouvre sur les toits de Marrakech. En bas, l'agitation de Bab Doukkala ; en haut, le calme, le thé à la menthe et la Koutoubia au loin.", "en": "Push the door, climb the medina staircase and step into the light: the terrace opens onto the rooftops of Marrakech. Below, the bustle of Bab Doukkala; above, calm, mint tea and the Koutoubia in the distance." },
+    "body2": { "fr": "La cuisine est marocaine et généreuse : tagines, couscous, grillades au charbon, pastilla et douceurs. Les prix restent simples (50 à 150 DH), l'accueil chaleureux, et la vue offerte.", "en": "The kitchen is Moroccan and generous: tagines, couscous, charcoal grills, pastilla and sweets. Prices stay simple (50 to 150 DH), the welcome is warm, and the view is on the house." },
+    "detailsTitle": { "fr": "En bref", "en": "At a glance" },
+    "details": [
+      { "label": { "fr": "Cuisine", "en": "Cuisine" }, "value": { "fr": "Marocaine · beldi · rooftop", "en": "Moroccan · beldi · rooftop" } },
+      { "label": { "fr": "Budget", "en": "Budget" }, "value": { "fr": "50–150 DH / personne", "en": "MAD 50–150 / person" } },
+      { "label": { "fr": "Service", "en": "Service" }, "value": { "fr": "Sur place · à emporter", "en": "Dine-in · takeaway" } },
+      { "label": { "fr": "Quartier", "en": "Neighbourhood" }, "value": { "fr": "Bab Doukkala, médina", "en": "Bab Doukkala, medina" } }
+    ]
+  },
+  "contactSection": {
+    "eyebrow": { "fr": "Nous trouver", "en": "Find us" },
+    "title": { "fr": "Réservez votre table sur le toit", "en": "Book your table on the rooftop" },
+    "body": { "fr": "Réservation par téléphone, tous les jours. Pour les couchers de soleil, pensez à réserver à l'avance.", "en": "Reservations by phone, every day. For sunset seatings, it's best to book ahead." },
+    "addressLabel": { "fr": "Adresse", "en": "Address" },
+    "phoneLabel": { "fr": "Téléphone", "en": "Phone" },
+    "hoursLabel": { "fr": "Horaires", "en": "Hours" },
+    "hoursValue": { "fr": "Tous les jours · ferme à 23h (horaires détaillés à confirmer)", "en": "Daily · closes 11 PM (detailed hours to be confirmed)" }
+  },
+  "footer": {
+    "tagline": { "fr": "Cuisine marocaine en terrasse, sur les toits de la médina.", "en": "Moroccan cooking on the rooftop, above the medina." },
+    "reserveLine": { "fr": "Réservez au 06 61 14 21 20", "en": "Reserve on +212 6 61 14 21 20" },
+    "rights": { "fr": "Tous droits réservés.", "en": "All rights reserved." },
+    "credit": { "fr": "Photos © leurs auteurs · à remplacer par les visuels du restaurant.", "en": "Photos © their authors · to be replaced with the restaurant's own visuals." }
+  },
+  "seo": {
+    "home": {
+      "title": { "fr": "Les Terrasses Du Beldi · Restaurant rooftop, médina de Marrakech", "en": "Les Terrasses Du Beldi · Rooftop restaurant, Marrakech medina" },
+      "description": { "fr": "Restaurant marocain en rooftop à Bab Doukkala, Marrakech. Tagines, couscous et thé à la menthe face à la Koutoubia. 4,4★ (338 avis). Réservez au 06 61 14 21 20.", "en": "Moroccan rooftop restaurant at Bab Doukkala, Marrakech. Tagines, couscous and mint tea facing the Koutoubia. 4.4★ (338 reviews). Reserve on +212 6 61 14 21 20." }
+    },
+    "about": {
+      "title": { "fr": "Le lieu · Les Terrasses Du Beldi, rooftop Marrakech", "en": "The rooftop · Les Terrasses Du Beldi, Marrakech" },
+      "description": { "fr": "Un rooftop au cœur de la médina de Marrakech : zellige, lanternes et vue sur la Koutoubia. Cuisine beldi généreuse, de 50 à 150 DH.", "en": "A rooftop in the heart of the Marrakech medina: zellige, lanterns and a view of the Koutoubia. Generous beldi cooking, MAD 50–150." }
+    },
+    "menu": {
+      "title": { "fr": "Carte · Les Terrasses Du Beldi, Marrakech", "en": "Menu · Les Terrasses Du Beldi, Marrakech" },
+      "description": { "fr": "La carte des Terrasses Du Beldi : entrées, tagines, couscous, grillades, desserts et jus frais. Prix en dirhams.", "en": "The Les Terrasses Du Beldi menu: starters, tagines, couscous, grills, desserts and fresh juices. Prices in dirhams." }
+    },
+    "contact": {
+      "title": { "fr": "Nous trouver · Les Terrasses Du Beldi, Bab Doukkala", "en": "Find us · Les Terrasses Du Beldi, Bab Doukkala" },
+      "description": { "fr": "202 Rue Bab Doukkala, Marrakech. Réservez votre table sur le toit au 06 61 14 21 20. Itinéraire et horaires.", "en": "202 Rue Bab Doukkala, Marrakech. Book your rooftop table on +212 6 61 14 21 20. Directions and hours." }
+    }
+  }
+}
